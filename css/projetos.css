@@ -37,7 +37,7 @@
 
     .container-fluid{
         padding: 50px 50px;
-    
+
         span{
             color: var(--accent);
         }
@@ -50,37 +50,37 @@
     }
 
     .card {
-    background-color: var(--bg-card);
-    height: 100%;
-    border: 1px solid rgba(0, 242, 255, 0.2);
-    border-radius: 12px;
-    padding: 10px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
-    transition: all 0.3s ease-in-out;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    border-color: var(--accent);
-    box-shadow: 0 8px 25px rgba(0, 242, 255, 0.25);
-}
-
-.card-title {
-    color: var(--text-main);
-    font-size: 1.4rem;
-    font-weight: bold;
-    margin-bottom: 1rem;
-    
-    span {
-        color: var(--accent);
+        background-color: var(--bg-card);
+        height: 100%;
+        border: 1px solid rgba(0, 242, 255, 0.2);
+        border-radius: 12px;
+        padding: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        transition: all 0.3s ease-in-out;
     }
-}
 
-.card-text {
-    color: var(--text-muted);
-    font-size: 1rem;
-    line-height: 1.5; /* Melhora a legibilidade do texto interno */
-}
+    .card:hover {
+        transform: translateY(-5px);
+        border-color: var(--accent);
+        box-shadow: 0 8px 25px rgba(0, 242, 255, 0.25);
+    }
+
+    .card-title {
+        color: var(--text-main);
+        font-size: 1.4rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+
+        span {
+            color: var(--accent);
+        }
+    }
+
+    .card-text {
+        color: var(--text-muted);
+        font-size: 1rem;
+        line-height: 1.5;
+    }
 }
 
 .title-proje{
@@ -113,26 +113,26 @@
     backdrop-filter: blur(10px);
     padding: 50px 50px;
     margin-bottom: 2%;
-    
+
     .linha{
         margin-left: auto;
         margin-right: auto;
         margin-top: 20px;
         width: 60px;
         height: 3px;
-        background: var(--accent);  
-    } 
+        background: var(--accent);
+    }
 }
 
 .projeto-wrapper {
     position: relative;
     width: 100%;
-    height: 70vh; /* Altura generosa para desktop */
-    min-height: 500px; 
+    height: 70vh;
+    min-height: 500px;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
     margin-bottom: 10vh;
     background-color: white;
 }
@@ -141,28 +141,25 @@
     width: 100%;
     height: 100%;
     border: none;
-    /* No desktop, fica sem zoom e com barra de rolagem normal nativa do iframe */
 }
 
-/* =========================================
-   AJUSTES EXCLUSIVOS PARA MOBILE (TELEMÓVEL)
-========================================= */
+/* mobile */
 @media (max-width: 768px) {
     .projeto-wrapper {
         width: 100%;
-        height: 400px; /* Altura ajustada para mostrar o projeto completo de ponta a ponta */
+        height: 400px;
         overflow: hidden;
         background-color: white;
         display: flex;
         justify-content: center;
         align-items: flex-start;
     }
-    
+
     .projeto-iframe {
-        width: 1000px;  /* Largura simulada ideal para desktop em miniatura */
-        height: 1400px; /* Altura suficiente para exibir o rodapé */
+        width: 1000px;
+        height: 1400px;
         border: none;
-        zoom: 0.32;     /* Escala ideal para ocupar toda a largura da tela do telemóvel sem sobras laterais */
+        zoom: 0.32; 
     }
 }
 
@@ -185,9 +182,7 @@
     box-shadow: var(--accent) 0px 0px 15px;
 }
 
-/* =========================================
-   AJUSTES RESPONSIVOS PARA MOBILE (EXCLUSÃO DE SCROLL HORIZONTAL)
-========================================= */
+/* mobile - evita scroll horizontal */
 @media (max-width: 768px) {
     #Info_Projeto .container-fluid,
     #projeto {
@@ -201,7 +196,7 @@
         padding-left: 15px !important;
         padding-right: 15px !important;
     }
-    
+
     .title-projetos {
         font-size: 2.2rem !important;
     }
